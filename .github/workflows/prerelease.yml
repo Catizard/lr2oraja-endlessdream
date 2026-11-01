@@ -35,7 +35,7 @@ jobs:
       uses: gradle/actions/setup-gradle@v3
       with:
         gradle-version: wrapper
-        cached-read-only: true
+        cache-read-only: true
 
     - name: Execute Windows Gradle build
       run: ./gradlew clean -Dplatform=windows shadowJar
