@@ -1,4 +1,4 @@
-name: "pre-release"
+name: "lr2 skin loader preview"
 
 on:
   push:
@@ -49,8 +49,8 @@ jobs:
       uses: "marvinpinto/action-automatic-releases@latest"
       with:
         repo_token: "${{ secrets.GITHUB_TOKEN }}"
-        automatic_release_tag: "pre-release"
+        automatic_release_tag: "lr2skinloader-preview"
         prerelease: true
-        title: "Unstable Development Build"
+        title: "LR2 Skin Loader Preview"
         files: |
           dist/*
