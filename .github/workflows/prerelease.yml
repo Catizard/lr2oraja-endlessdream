@@ -38,13 +38,13 @@ jobs:
         cache-read-only: true
 
     - name: Execute Windows Gradle build
-      run: ./gradlew clean -Dplatform=windows shadowJar
+      run: ./gradlew clean --no-build-cache -Dplatform=windows shadowJar
     - name: Execute Linux Gradle build
-      run: ./gradlew clean -Dplatform=linux shadowJar
+      run: ./gradlew clean --no-build-cache -Dplatform=linux shadowJar
     - name: Execute Macos(x86) Gradle build
-      run: ./gradlew clean -Dplatform=macos shadowJar
+      run: ./gradlew clean --no-build-cache -Dplatform=macos shadowJar
     - name: Execute Macos(arm) Gradle build
-      run: ./gradlew clean -Dplatform=macos -Darch=aarch64 shadowJar
+      run: ./gradlew clean --no-build-cache -Dplatform=macos -Darch=aarch64 shadowJar
 
     - name: Make Github release with build artifacts
       uses: "marvinpinto/action-automatic-releases@latest"
